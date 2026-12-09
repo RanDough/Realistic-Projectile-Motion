@@ -53,7 +53,7 @@ class Motion:
         self.initiate()
 
     def initiate(self):
-        self.fig = plt.figure(figsize=(16, 9), facecolor='antiquewhite')
+        self.fig = plt.figure(figsize=(20, 9), facecolor='antiquewhite')
         plt.subplots_adjust(left=0.05, right= 0.95, bottom=0.32, top=0.92, hspace=0.4)
         self.fig.patch.set_linewidth(7)
         self.fig.patch.set_edgecolor('darkgoldenrod')
@@ -442,5 +442,4 @@ class Motion:
         
 motion = Motion()
 motion.setup()
-plt.show()
-
+plt.show() 
